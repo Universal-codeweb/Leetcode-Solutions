@@ -97,8 +97,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+| [1603-design-parking-system](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1603-design-parking-system) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1603-design-parking-system) |
+## Counting
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
