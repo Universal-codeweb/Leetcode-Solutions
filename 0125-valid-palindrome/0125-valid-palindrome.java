@@ -1,13 +1,12 @@
 class Solution {
     public boolean isPalindrome(String s) {
         StringBuffer r = new StringBuffer();
-        int i=s.length()-1;
-        if(s.equals(" "))return true;
-        while(i>=0){
-            if(Character.isLetterOrDigit(s.charAt(i))){
-                r.append(Character.toLowerCase(s.charAt(i)));
+        if(s.equals(" ")) return true;
+        for(int i=0; i<s.length();i++){
+            char ch = Character.toLowerCase(s.charAt(i));
+            if(Character.isLetterOrDigit(ch)){
+                r.append(ch);
             }
-            i--;
         }
         String s2= new String(r);
         String s1= r.reverse().toString();
