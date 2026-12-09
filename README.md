@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0066-plus-one) |
+| [0136-single-number](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1672-richest-customer-wealth](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0136-single-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
 |  |
