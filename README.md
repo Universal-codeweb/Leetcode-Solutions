@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1656-design-an-ordered-stream](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1656-design-an-ordered-stream) |
 | [1672-richest-customer-wealth](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [1656-design-an-ordered-stream](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1656-design-an-ordered-stream) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -110,8 +112,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1603-design-parking-system) |
+| [1656-design-an-ordered-stream](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1656-design-an-ordered-stream) |
 ## Counting
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1603-design-parking-system) |
+## Data Stream
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1656-design-an-ordered-stream) |
 <!---LeetCode Topics End-->
