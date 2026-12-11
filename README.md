@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+| [0771-jewels-and-stones](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0771-jewels-and-stones) |
 ## String Matching
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0771-jewels-and-stones](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1656-design-an-ordered-stream](https://github.com/Universal-codeweb/Leetcode-Solutions/tree/master/1656-design-an-ordered-stream) |
 ## Floyd's Cycle Finding Algorithm
 |  |
